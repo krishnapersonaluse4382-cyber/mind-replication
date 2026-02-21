@@ -1,0 +1,13 @@
+{
+    "name": "mind-replication-image-engine",
+    "version": "1.0.0",
+    "description": "Autonomous Image Generation for Mind Replication",
+    "main": "generate_image.js",
+    "scripts": {
+        "start": "node generate_image.js"
+    },
+    "dependencies": {
+        "axios": "^1.6.7",
+        "dotenv": "^16.4.5"
+    }
+}

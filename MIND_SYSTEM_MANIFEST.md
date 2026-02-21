@@ -23,20 +23,19 @@ For every visual research target, extract:
 - **Technical DNA**: Effects, Typography (typeface/alignment/spacing), Texture, Glow, Color Grading, Composition (Shadows/Lighting).
 - **The "Humanic" Override**: Force mechanics-consistency (physics) + addition of natural errors/textures.
 
-## 4. SYSTEM ARCHITECTURE
+## 4. SYSTEM ARCHITECTURE (Cognition OS)
 ### The Pipeline (A -> E -> F)
 1. **Place A (Notion)**: Source of Truth (Mental Models & Inventory).
 2. **Place B (Antigravity)**: Local Processing and Workflow Triggering.
 3. **Place C (GitHub)**: Syncing context between PC and Laptop.
-4. **Place D (Local Folders)**: `C:\Users\praja\.gemini\antigravity\scratch\Mind replication`
-5. **Place E (Outcome)**: Premium, cinematic scripts, edits, and business strategies.
+4. **Place D (Local)**: `cognition/` (The Brain) and `tools/` (The Engine).
 
 ### Folder Mapping:
-- `invariants/`: Universal rules (Aesthetic, ROI).
-- `blueprints/`: Domain-specific logic (Blue Ocean, Graphic Design).
-- `.agent/workflows/`: The execution engine.
-- `archive/`: Learning Database (Trial & Error logs).
-- `work-in-progress/`: Active client delivery files.
+- **`cognition/models/`**: Strategic frameworks (Blue Ocean, Business ROI, Systems Thinking).
+- **`cognition/invariants/`**: The Laws (Visual Physics, Relational Mathematics, Constraints).
+- **`cognition/execution/`**: The "Hands" (API Scripts, Node.js Compiler, Auto-Typer).
+- **`tools/`**: Asset generation and local image processing.
+- **`archive/`**: Trial & Error logs and target research.
 
 ## 5. INTEGRATIONS & ARSENAL
 - **GitHub**: `Mind replication` repo for multi-device sync.
